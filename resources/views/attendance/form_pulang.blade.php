@@ -110,8 +110,8 @@
 </style>
 
 <div class="attendance-container">
-    <h2>Absensi Pulang</h2>
-    <p>Pegawai Non-ASN - Dinas Kominfo Kota Binjai</p>
+    <h2>Absensi Pulang </h2>
+    <p>Tentor Bimbingan Belajar EDULAB</p>
 
     {{-- Alert Session --}}
     @if(session('success'))
@@ -136,7 +136,7 @@
         @csrf
 
         <div class="form-group mb-3">
-            <label for="nama">Nama:</label>
+            <label for="nama">Nama Tentor:</label>
             <select name="nama" id="nama" class="form-control select2" required>
                 <option value="">-- Pilih Nama --</option>
                 @foreach($users as $user)
@@ -145,7 +145,7 @@
             </select>
         </div>
 
-        <div class="form-group mb-3">
+               <div class="form-group mb-3">
             <label for="tanggal">Tanggal</label>
             <input type="date" class="form-control" name="tanggal" value="{{ date('Y-m-d') }}" readonly>
         </div>
@@ -158,20 +158,8 @@
         <input type="hidden" name="status" value="Hadir">
         <input type="hidden" name="keterangan" value="Absen Pulang">
 
-        <div class="form-group mb-4">
-            <label for="foto_muka">Foto Muka Saat Pulang (Webcam)</label>
-            <input type="hidden" name="foto_muka" id="foto_muka" required>
-            <div class="camera-box">
-                <img id="preview" alt="Preview Foto">
-                <br>
-                <video id="video" autoplay></video>
-                <canvas id="canvas" width="300" height="225"></canvas>
-                <br>
-                <button type="button" onclick="ambilFoto()" class="btn btn-secondary">📸 Ambil Foto</button>
-            </div>
-        </div>
 
-        <button type="submit" class="btn btn-primary">✅ Simpan Absensi Pulang</button>
+        <button type="submit" class="btn btn-primary">✅ Simpan </button>
     </form>
 </div>
 
